@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
-    <title>Privacy Policy - TaskLock</title>
+    <title>Privacy Policy - Hasp</title>
     <style>
         body {
             font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
@@ -44,52 +44,53 @@
 </head>
 <body>
     <div class="container">
-        <h1>Privacy Policy for TaskLock</h1>
-        <p class="last-updated"><strong>Last Updated:</strong> July 20, 2026</p>
-
-        <p>TaskLock ("we", "our", or "us") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, and safeguard your information when you use our mobile application ("TaskLock" or the "App").</p>
-
+        <h1>Privacy Policy for Hasp</h1>
+        <p class="last-updated"><strong>Last Updated:</strong> December 10, 2026</p>
+        <p>Hasp, formerly called TaskLock ("we", "our", or "us"), is committed to protecting your privacy. This Privacy Policy explains how we collect, use, and safeguard your information when you use our mobile application ("Hasp" or the "App").</p>
         <h2>1. Information We Collect</h2>
-
         <h3>A. Data Stored Locally</h3>
-        <p>TaskLock is designed to prioritize your privacy. All your core data—including your tasks, habits, dailies, and Screen Time preferences—is <strong>stored locally on your device</strong>. We do not sync this personal data to our servers.</p>
-
+        <p>Hasp is designed to prioritize your privacy. All your core data—including your tasks, habits, dailies, and Screen Time preferences—is <strong>stored locally on your device</strong>. We do not sync this personal data to our servers.</p>
         <h3>B. Screen Time API</h3>
-        <p>TaskLock uses Apple's Screen Time API (FamilyControls, DeviceActivity, and ManagedSettings) to block distracting apps while you have active locking tasks.</p>
+        <p>Hasp uses Apple's Screen Time API (FamilyControls, DeviceActivity, and ManagedSettings) to block distracting apps while you have active locking tasks.</p>
         <ul>
             <li>We do not have access to the names, icons, or identities of the apps you choose to block.</li>
             <li>Apple provides us with opaque tokens that we use to enforce the blocks. We never transmit these tokens off your device.</li>
         </ul>
-
         <h3>C. Telemetry and Analytics</h3>
-        <p>To improve TaskLock, we collect anonymous usage data (telemetry). This data does not contain personally identifiable information or the contents of your tasks/habits.</p>
+        <p>To improve Hasp, we collect usage data (telemetry). This data does not contain your name, email address, the contents of your tasks/habits, or anything you type.</p>
         <ul>
-            <li>We track anonymous events (e.g., "Task Completed", "App Blocked", "Subscription Purchased").</li>
+            <li>We track usage events (e.g., "Task Completed", "App Blocked", "Subscription Purchased").</li>
+            <li>Each event includes the app version and build number, the iOS major version (e.g., "iOS 18"), and whether the app came from the App Store or a TestFlight beta.</li>
+            <li>To understand how usage changes over time, the App keeps a few counters on your device (the week it was installed and how many days it has been used). Only coarse ranges are sent (e.g., "installed in week 49" or "used on 4–7 days"), never exact dates or counts.</li>
+            <li>Events also say whether you use the free version, a free trial or Premium.</li>
+            <li>Events never contain what you type or which apps you block.</li>
+            <li>We send these events to two analytics services:
+            <ul>
+                <li><strong>Aptabase</strong> receives them anonymously, without any identifier for you or your device.</li>
+                <li><strong>PostHog</strong> receives the same events together with a random identifier that RevenueCat creates for each installation of the App, and random installation and session identifiers that PostHog creates (none of them is your Apple ID, name, email, or Apple's advertising or vendor identifier). This lets us see how the App is used over time by the same installation, for example whether people who finish setup keep using the App. PostHog also stores a few coarse facts about that installation: the week it was installed, whether it is free, in a trial or Premium, how first-time setup went, which kind of block came first, and the reason chosen if you close the subscription screen and answer the optional question. PostHog also receives a few technical details: the kind of device (phone, tablet or computer), the major version of the operating system and the time zone. It does not receive the device model, the screen size or the language. The App tells PostHog not to work out a location from your IP address, and we configure PostHog not to store the IP address it sees when the App sends data. We store PostHog data in the European Union.</li>
+            </ul></li>
+            <li>We do not use this data for advertising, do not sell it, and do not combine it with data from other companies to track you across apps or websites.</li>
             <li>This helps us understand how the App is used and identify bugs or performance issues.</li>
         </ul>
-
         <h2>2. How We Use Your Information</h2>
         <ul>
             <li><strong>To Provide the Service:</strong> We use your local data and Screen Time permissions strictly to provide the core functionality of the App (blocking apps until tasks are completed).</li>
-            <li><strong>To Improve the App:</strong> Anonymous telemetry helps us prioritize new features and fix bugs.</li>
+            <li><strong>To Improve the App:</strong> Telemetry helps us prioritize new features and fix bugs.</li>
             <li><strong>To Process Purchases:</strong> If you purchase a premium subscription, payment processing is handled securely by Apple and RevenueCat. We do not have access to your credit card information.</li>
         </ul>
-
         <h2>3. Data Security</h2>
         <p>We use industry-standard security measures to protect the limited information we collect. Since your core data remains on your device, it is protected by the security mechanisms of iOS (such as your passcode or Face ID).</p>
-
         <h2>4. Third-Party Services</h2>
-        <p>TaskLock utilizes the following third-party services:</p>
+        <p>Hasp utilizes the following third-party services:</p>
         <ul>
-            <li><strong>Apple (App Store & Screen Time):</strong> For app distribution, Screen Time API, and subscription billing.</li>
-            <li><strong>RevenueCat:</strong> For validating and managing premium subscriptions.</li>
+            <li><strong>Apple (App Store &amp; Screen Time):</strong> For app distribution, Screen Time API, and subscription billing.</li>
+            <li><strong>RevenueCat:</strong> For validating and managing premium subscriptions. RevenueCat identifies each installation with a random identifier it creates. The App also stores a few coarse facts about how the App is used on that identifier (the week it was installed, how first-time setup went, which kind of block came first, and the reason chosen if you close the subscription screen and answer the optional question), so we can understand which experiences lead to subscriptions. The App also sends RevenueCat an attribution token from Apple's AdServices framework. If you installed the App from an Apple Search Ads ad, Apple tells RevenueCat which campaign led to the install; otherwise there is nothing to attribute. This needs no tracking permission and does not identify you.</li>
             <li><strong>Aptabase:</strong> For collecting anonymous usage data.</li>
+            <li><strong>PostHog:</strong> For product analytics on usage data linked to the random installation identifier described above (hosted in the European Union).</li>
         </ul>
         <p>Please review their respective privacy policies for more details on how they handle your data.</p>
-
         <h2>5. Changes to This Privacy Policy</h2>
         <p>We may update our Privacy Policy from time to time. We will notify you of any changes by posting the new Privacy Policy on this page and updating the "Last Updated" date.</p>
-
         <h2>6. Contact Us</h2>
         <p>If you have any questions or concerns about this Privacy Policy, please contact us at: <a href="mailto:celik@alifirat.xyz">celik@alifirat.xyz</a>.</p>
     </div>
